@@ -1,0 +1,1190 @@
+{
+  "analysis_results": {
+    "vllm-project/vllm": {
+      "name": "vllm-project/vllm",
+      "info": {
+        "stars": 98271,
+        "forks": 25771,
+        "open_issues": 11869,
+        "description": "A high-throughput and memory-efficient inference and serving engine for LLMs"
+      },
+      "commits": {
+        "total": 38,
+        "by_category": {
+          "bug": 14,
+          "feature": 8,
+          "performance": 8,
+          "model_support": 4,
+          "kernel": 2,
+          "other": 2
+        },
+        "top_authors": {
+          "aoshen02": 4,
+          "Nils Matteson": 2,
+          "Wentao Ye": 2,
+          "Sherif Waly": 2,
+          "Dongji Gao": 1,
+          "afriedri-amd": 1,
+          "Andreas Karatzas": 1,
+          "JartX": 1,
+          "Zohaib Moti": 1,
+          "Tony Lin": 1
+        },
+        "key_commits": []
+      },
+      "issues": {
+        "total": 34,
+        "by_category": {
+          "bug": 14,
+          "feature": 8,
+          "other": 5,
+          "performance": 3,
+          "ci_docs": 2,
+          "model_support": 1,
+          "distributed": 1
+        },
+        "notable": [
+          {
+            "number": 32335,
+            "title": "[Feature]: Extract KV-Cache update from all attention backends",
+            "html_url": "https://github.com/vllm-project/vllm/issues/32335",
+            "user": "ElizaWszola",
+            "comments": 61,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "help wanted",
+              "good first issue",
+              "feature request"
+            ]
+          },
+          {
+            "number": 71356,
+            "title": "[Feature]: Complete GrpcLlm (--remote-generation-url) for gateway loopback serving",
+            "html_url": "https://github.com/vllm-project/vllm/issues/71356",
+            "user": "ahg-g",
+            "comments": 11,
+            "state": "open",
+            "category": "feature",
+            "labels": []
+          },
+          {
+            "number": 45709,
+            "title": "[Performance]: TTFT of graph mode is about 25% worse than that of eager mode.",
+            "html_url": "https://github.com/vllm-project/vllm/issues/45709",
+            "user": "zhenwei-intel",
+            "comments": 9,
+            "state": "open",
+            "category": "performance",
+            "labels": [
+              "performance"
+            ]
+          },
+          {
+            "number": 70265,
+            "title": "[Feature]: Write the resolved vllm serve settings to a YAML file that --config can load",
+            "html_url": "https://github.com/vllm-project/vllm/issues/70265",
+            "user": "renaissancor",
+            "comments": 9,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "feature request"
+            ]
+          },
+          {
+            "number": 69888,
+            "title": "[RFC]: CPU Offloading Tier: Best-Effort KV Hint Retention",
+            "html_url": "https://github.com/vllm-project/vllm/issues/69888",
+            "user": "orozery",
+            "comments": 8,
+            "state": "open",
+            "category": "other",
+            "labels": [
+              "RFC"
+            ]
+          },
+          {
+            "number": 70917,
+            "title": "[RFC]: Per-request reproducible inference (`SamplingParams(reproducible=True)`)",
+            "html_url": "https://github.com/vllm-project/vllm/issues/70917",
+            "user": "devanshi-code18",
+            "comments": 6,
+            "state": "open",
+            "category": "ci_docs",
+            "labels": [
+              "rocm",
+              "quantization"
+            ]
+          },
+          {
+            "number": 70840,
+            "title": "[Feature]: Per-request image limits to match hosted APIs (decode budget vs --limit-mm-per-prompt, many-image dimension limit, inline size limits)",
+            "html_url": "https://github.com/vllm-project/vllm/issues/70840",
+            "user": "robertgshaw2-redhat",
+            "comments": 6,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "feature request"
+            ]
+          },
+          {
+            "number": 71487,
+            "title": "[Performance]: Batch-invariant matmul on A100 (SM 8.0) has no tuned or generic config; decode 2-3x slower than with batch invariance off",
+            "html_url": "https://github.com/vllm-project/vllm/issues/71487",
+            "user": "imthomp",
+            "comments": 5,
+            "state": "open",
+            "category": "performance",
+            "labels": [
+              "batch-invariance"
+            ]
+          },
+          {
+            "number": 71275,
+            "title": "[Performance]: Closed-Loop Realized-τ Circuit Breaker for V1 EAGLE-3 Speculative Decoding under Non-English / Domain-Mismatched & XGrammar Structured Workloads",
+            "html_url": "https://github.com/vllm-project/vllm/issues/71275",
+            "user": "Brinkzee",
+            "comments": 4,
+            "state": "open",
+            "category": "performance",
+            "labels": [
+              "performance",
+              "structured-output",
+              "speculative-decoding",
+              "quantization"
+            ]
+          }
+        ]
+      },
+      "pull_requests": {
+        "total": 500,
+        "merged": 40,
+        "open": 437,
+        "closed": 23,
+        "by_category": {
+          "bug": 187,
+          "feature": 89,
+          "performance": 64,
+          "ci_docs": 50,
+          "model_support": 42,
+          "other": 28,
+          "kernel": 28,
+          "distributed": 9,
+          "refactor": 3
+        },
+        "notable": [
+          {
+            "number": 67381,
+            "title": "[ROCm][Muse Spark] Online fp8_per_channel dense linears on gfx950",
+            "html_url": "https://github.com/vllm-project/vllm/pull/67381",
+            "user": "mawong-amd",
+            "comments": 54,
+            "state": "merged",
+            "category": "ci_docs",
+            "labels": [
+              "documentation",
+              "rocm",
+              "ci/build"
+            ]
+          },
+          {
+            "number": 65546,
+            "title": "[Frontend] Add endpoint plugin startup and cleanup hooks",
+            "html_url": "https://github.com/vllm-project/vllm/pull/65546",
+            "user": "pdtgct",
+            "comments": 52,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "documentation",
+              "frontend",
+              "ready",
+              "ci/build",
+              "verified",
+              "rust"
+            ]
+          },
+          {
+            "number": 63402,
+            "title": "[ROCm][Quantization] Add int8 lm_head quantization (per-channel and per-group-32) for RDNA (gfx11/gfx12)",
+            "html_url": "https://github.com/vllm-project/vllm/pull/63402",
+            "user": "zohaibm-amd",
+            "comments": 46,
+            "state": "merged",
+            "category": "feature",
+            "labels": [
+              "documentation",
+              "rocm",
+              "ready",
+              "ci/build",
+              "quantization"
+            ]
+          },
+          {
+            "number": 70021,
+            "title": "[KV Offload] Keep per-request manager state out of ReqContext",
+            "html_url": "https://github.com/vllm-project/vllm/pull/70021",
+            "user": "sssqqeer",
+            "comments": 42,
+            "state": "open",
+            "category": "other",
+            "labels": [
+              "ready",
+              "nixl"
+            ]
+          },
+          {
+            "number": 45819,
+            "title": "[Feature] Add batch invariance support to GDN_ATTN backend",
+            "html_url": "https://github.com/vllm-project/vllm/pull/45819",
+            "user": "yuvalluria",
+            "comments": 40,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "v1",
+              "qwen",
+              "batch-invariance"
+            ]
+          },
+          {
+            "number": 68540,
+            "title": "[KV Connector] Sync the builtin LMCache MP connector with LMCache v0.5.8",
+            "html_url": "https://github.com/vllm-project/vllm/pull/68540",
+            "user": "deng451e",
+            "comments": 37,
+            "state": "open",
+            "category": "ci_docs",
+            "labels": [
+              "documentation",
+              "rocm",
+              "ready",
+              "ci/build",
+              "kv-connector"
+            ]
+          },
+          {
+            "number": 65754,
+            "title": "[ROCm][RDNA][MoE] Add hybrid W4A16 MoE backend for gfx115x (HIP decode + Triton prefill)",
+            "html_url": "https://github.com/vllm-project/vllm/pull/65754",
+            "user": "stoivonen-amd",
+            "comments": 34,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "documentation",
+              "rocm",
+              "ready",
+              "needs-rebase",
+              "ci/build"
+            ]
+          },
+          {
+            "number": 60478,
+            "title": "[Perf][Model][Multimodal] Batch Gemma 4 vision pooler and fuse vision/audio RMSNorm and 2D RoPE",
+            "html_url": "https://github.com/vllm-project/vllm/pull/60478",
+            "user": "lucianommartins",
+            "comments": 32,
+            "state": "open",
+            "category": "performance",
+            "labels": [
+              "documentation",
+              "ready",
+              "multi-modality",
+              "kv-connector",
+              "nvidia",
+              "mooncake",
+              "nixl"
+            ]
+          },
+          {
+            "number": 62148,
+            "title": "[Kernel][Perf] Add H20 block-FP8 fused MoE config for E=512,N=128 (Qwen3.5-397B-A17B-FP8 TP8, up to 2.0x)",
+            "html_url": "https://github.com/vllm-project/vllm/pull/62148",
+            "user": "yibol9768-alt",
+            "comments": 29,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "ready",
+              "qwen"
+            ]
+          },
+          {
+            "number": 50573,
+            "title": "[CPU] Added SVE128 and SVE256 support to vectorizer backend. ",
+            "html_url": "https://github.com/vllm-project/vllm/pull/50573",
+            "user": "almayne",
+            "comments": 29,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "ready",
+              "ci/build",
+              "cpu"
+            ]
+          }
+        ]
+      },
+      "releases": []
+    },
+    "sgl-project/sglang": {
+      "name": "sgl-project/sglang",
+      "info": {
+        "stars": 39442,
+        "forks": 11184,
+        "open_issues": 7986,
+        "description": "SGLang is a high-performance serving framework for large language models and multimodal models."
+      },
+      "commits": {
+        "total": 44,
+        "by_category": {
+          "feature": 17,
+          "bug": 15,
+          "performance": 8,
+          "refactor": 3,
+          "model_support": 1
+        },
+        "top_authors": {
+          "metamergebot": 19,
+          "Mick": 5,
+          "Chunan Zeng": 2,
+          "McZyWu": 1,
+          "Shangming Cai": 1,
+          "Banruo Liu": 1,
+          "rystewart-nvidia": 1,
+          "yuyu5333": 1,
+          "sieuchuoi": 1,
+          "Kaixing Wu": 1
+        },
+        "key_commits": []
+      },
+      "issues": {
+        "total": 23,
+        "by_category": {
+          "feature": 8,
+          "other": 6,
+          "bug": 6,
+          "performance": 1,
+          "model_support": 1,
+          "kernel": 1
+        },
+        "notable": [
+          {
+            "number": 26340,
+            "title": "CUDA Coredump Tracker",
+            "html_url": "https://github.com/sgl-project/sglang/issues/26340",
+            "user": "hnyls2002",
+            "comments": 421,
+            "state": "open",
+            "category": "kernel",
+            "labels": []
+          },
+          {
+            "number": 50045,
+            "title": "SGLang 1.0 Release Tracker",
+            "html_url": "https://github.com/sgl-project/sglang/issues/50045",
+            "user": "hnyls2002",
+            "comments": 24,
+            "state": "open",
+            "category": "other",
+            "labels": [
+              "roadmap"
+            ]
+          },
+          {
+            "number": 53203,
+            "title": "[Roadmap] SGLang Diffusion Physical AI and Robotics Serving, Simulation, and Post-Training",
+            "html_url": "https://github.com/sgl-project/sglang/issues/53203",
+            "user": "rwang5203",
+            "comments": 23,
+            "state": "open",
+            "category": "other",
+            "labels": []
+          },
+          {
+            "number": 55298,
+            "title": "[NPU] [Roadmap] Qwen4-35B-A3B Day-0 Support & Optimization on Ascend 950 (arch35)",
+            "html_url": "https://github.com/sgl-project/sglang/issues/55298",
+            "user": "zjp-shadow",
+            "comments": 6,
+            "state": "open",
+            "category": "feature",
+            "labels": []
+          },
+          {
+            "number": 46900,
+            "title": "[Feature] [AMD] RDNA3/RDNA4 (gfx1100/gfx1201) on main: CI and upstreaming plan",
+            "html_url": "https://github.com/sgl-project/sglang/issues/46900",
+            "user": "vivienfanghuagood",
+            "comments": 4,
+            "state": "open",
+            "category": "feature",
+            "labels": []
+          },
+          {
+            "number": 54418,
+            "title": "[RFC] DeepSeek-V4.1 on SM80 (A100/A800)",
+            "html_url": "https://github.com/sgl-project/sglang/issues/54418",
+            "user": "syang-genai",
+            "comments": 3,
+            "state": "open",
+            "category": "model_support",
+            "labels": []
+          }
+        ]
+      },
+      "pull_requests": {
+        "total": 500,
+        "merged": 38,
+        "open": 419,
+        "closed": 43,
+        "by_category": {
+          "bug": 198,
+          "feature": 136,
+          "performance": 131,
+          "refactor": 10,
+          "ci_docs": 8,
+          "other": 6,
+          "model_support": 5,
+          "kernel": 4,
+          "api": 2
+        },
+        "notable": [
+          {
+            "number": 47271,
+            "title": "[Feat] Mistral-Large-4: add model support",
+            "html_url": "https://github.com/sgl-project/sglang/pull/47271",
+            "user": "JustinTong0323",
+            "comments": 69,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "documentation",
+              "amd",
+              "dependencies",
+              "Multi-modal",
+              "deepseek",
+              "speculative-decoding",
+              "hicache",
+              "npu",
+              "run-ci",
+              "run-ci-extra",
+              "memory-pool",
+              "bypass-fail-fast",
+              "parallel-stages",
+              "rust-processor",
+              "run-ci-nv-extra",
+              "run-ci-mlu-extra"
+            ]
+          },
+          {
+            "number": 47359,
+            "title": "[Feat] speculative: Add DSpine speculative decoding",
+            "html_url": "https://github.com/sgl-project/sglang/pull/47359",
+            "user": "HF-001",
+            "comments": 59,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "documentation",
+              "speculative-decoding",
+              "run-ci",
+              "jit-kernel"
+            ]
+          },
+          {
+            "number": 47276,
+            "title": "[Perf] [AMD] dsa: Faster gfx950 fused indexer logits and top-k for MTP verify rows",
+            "html_url": "https://github.com/sgl-project/sglang/pull/47276",
+            "user": "dorado269",
+            "comments": 54,
+            "state": "open",
+            "category": "performance",
+            "labels": [
+              "run-ci",
+              "jit-kernel"
+            ]
+          },
+          {
+            "number": 50621,
+            "title": "[Perf] spec: DFlash2 fused candidate selection on SM100",
+            "html_url": "https://github.com/sgl-project/sglang/pull/50621",
+            "user": "DarkSharpness",
+            "comments": 49,
+            "state": "open",
+            "category": "performance",
+            "labels": [
+              "run-ci",
+              "jit-kernel",
+              "bypass-fail-fast"
+            ]
+          },
+          {
+            "number": 50785,
+            "title": "[Feat] api.v1: Add opt-in administrative Shutdown RPC",
+            "html_url": "https://github.com/sgl-project/sglang/pull/50785",
+            "user": "andrewzyxing",
+            "comments": 46,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "documentation",
+              "dependencies",
+              "run-ci",
+              "rust-processor",
+              "mooncake"
+            ]
+          },
+          {
+            "number": 51471,
+            "title": "[Perf] paged-experts: fuse copying missing experts with MoE kernels (Triton and Marlin)",
+            "html_url": "https://github.com/sgl-project/sglang/pull/51471",
+            "user": "aojsd",
+            "comments": 45,
+            "state": "open",
+            "category": "performance",
+            "labels": [
+              "documentation",
+              "run-ci",
+              "jit-kernel"
+            ]
+          },
+          {
+            "number": 53433,
+            "title": "[Perf] cuda-graph: Raise the decode graph ceiling default to 128 for 20 to 35 GiB GPUs",
+            "html_url": "https://github.com/sgl-project/sglang/pull/53433",
+            "user": "brianosaurus",
+            "comments": 39,
+            "state": "open",
+            "category": "performance",
+            "labels": [
+              "run-ci"
+            ]
+          },
+          {
+            "number": 48302,
+            "title": "[Perf] [AMD] dsa: Replay one graph variant on every attention-DP rank and keep direct graph-input registration",
+            "html_url": "https://github.com/sgl-project/sglang/pull/48302",
+            "user": "llying-001",
+            "comments": 39,
+            "state": "open",
+            "category": "performance",
+            "labels": [
+              "run-ci"
+            ]
+          },
+          {
+            "number": 47383,
+            "title": "[Feat] [NPU] attention: Add native LIM and CopySFA KV offload",
+            "html_url": "https://github.com/sgl-project/sglang/pull/47383",
+            "user": "McZyWu",
+            "comments": 26,
+            "state": "merged",
+            "category": "feature",
+            "labels": [
+              "documentation",
+              "deepseek",
+              "npu",
+              "run-ci",
+              "jit-kernel",
+              "memory-pool",
+              "run-ci-nv-extra",
+              "run-ci-npu-extra"
+            ]
+          },
+          {
+            "number": 45643,
+            "title": "[Feat] metrics: count requests that meet latency SLOs for goodput",
+            "html_url": "https://github.com/sgl-project/sglang/pull/45643",
+            "user": "bowenwan6",
+            "comments": 25,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "documentation",
+              "run-ci",
+              "bypass-fail-fast"
+            ]
+          }
+        ]
+      },
+      "releases": []
+    },
+    "NVIDIA/TensorRT-LLM": {
+      "name": "NVIDIA/TensorRT-LLM",
+      "info": {
+        "stars": 15204,
+        "forks": 3001,
+        "open_issues": 2076,
+        "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way."
+      },
+      "commits": {
+        "total": 9,
+        "by_category": {
+          "bug": 5,
+          "feature": 3,
+          "model_support": 1
+        },
+        "top_authors": {
+          "TensorRT LLM AI Agent": 3,
+          "Dundy Pasupuleti": 1,
+          "YihuiLu512": 1,
+          "Chenghao Zhang": 1,
+          "Yiyun Lu": 1,
+          "Chien-Chun Hung": 1,
+          "Luke Miner": 1
+        },
+        "key_commits": []
+      },
+      "issues": {
+        "total": 7,
+        "by_category": {
+          "bug": 5,
+          "feature": 2
+        },
+        "notable": []
+      },
+      "pull_requests": {
+        "total": 135,
+        "merged": 16,
+        "open": 106,
+        "closed": 13,
+        "by_category": {
+          "bug": 50,
+          "feature": 47,
+          "performance": 21,
+          "other": 6,
+          "model_support": 4,
+          "ci_docs": 3,
+          "refactor": 2,
+          "kernel": 1,
+          "distributed": 1
+        },
+        "notable": [
+          {
+            "number": 22263,
+            "title": "[None][feat] Mass merge back MiniMax-M3.1-Flash runtime optimizations for Rubin (SM107)",
+            "html_url": "https://github.com/NVIDIA/TensorRT-LLM/pull/22263",
+            "user": "peihu-nv",
+            "comments": 267,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "api-compatible"
+            ]
+          },
+          {
+            "number": 21598,
+            "title": "[None][feat] Add experimental resident checkpoint lifecycle controls",
+            "html_url": "https://github.com/NVIDIA/TensorRT-LLM/pull/21598",
+            "user": "chienchunhung",
+            "comments": 116,
+            "state": "merged",
+            "category": "feature",
+            "labels": [
+              "api-compatible",
+              "ci: full pre-merge approved"
+            ]
+          },
+          {
+            "number": 23013,
+            "title": "[TRTLLM-18291][refactor] Retire MiniMax-H3 Modeling V1 and run DeCo-Attention on V2",
+            "html_url": "https://github.com/NVIDIA/TensorRT-LLM/pull/23013",
+            "user": "luyiyun1021",
+            "comments": 90,
+            "state": "merged",
+            "category": "model_support",
+            "labels": [
+              "VisualGen",
+              "ci: full pre-merge approved"
+            ]
+          },
+          {
+            "number": 22207,
+            "title": "[None][test] BREAKING: Exercise protected context-first cancellation through serving",
+            "html_url": "https://github.com/NVIDIA/TensorRT-LLM/pull/22207",
+            "user": "chienchunhung",
+            "comments": 78,
+            "state": "open",
+            "category": "ci_docs",
+            "labels": [
+              "api-breaking"
+            ]
+          },
+          {
+            "number": 22687,
+            "title": "[TRTLLM-17529][refactor] separate response completion from resource release",
+            "html_url": "https://github.com/NVIDIA/TensorRT-LLM/pull/22687",
+            "user": "Funatiq",
+            "comments": 57,
+            "state": "open",
+            "category": "refactor",
+            "labels": []
+          },
+          {
+            "number": 21212,
+            "title": "[TRTLLM-18143][feat] Add get_env_flag, a strict parser for on/off env switches",
+            "html_url": "https://github.com/NVIDIA/TensorRT-LLM/pull/21212",
+            "user": "yijingl-nvidia",
+            "comments": 52,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "Agent Code Review: High Risk"
+            ]
+          },
+          {
+            "number": 22204,
+            "title": "[None][feat] modeling_v2: Qwen3.8-27B-NVFP4 sm_120 tp1 target (qwen3_5)",
+            "html_url": "https://github.com/NVIDIA/TensorRT-LLM/pull/22204",
+            "user": "nvchenghaoz",
+            "comments": 51,
+            "state": "merged",
+            "category": "feature",
+            "labels": [
+              "api-compatible",
+              "ci: full pre-merge approved"
+            ]
+          },
+          {
+            "number": 22509,
+            "title": "[TRTLLM-17824][feat] Wide expert parallelism for the DeepSeek-R1 modeling_v2 target",
+            "html_url": "https://github.com/NVIDIA/TensorRT-LLM/pull/22509",
+            "user": "ruocheng-nv",
+            "comments": 50,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "api-compatible"
+            ]
+          },
+          {
+            "number": 22403,
+            "title": "[None][feat] Mooncake store: donate more host memory to the pool after warmup",
+            "html_url": "https://github.com/NVIDIA/TensorRT-LLM/pull/22403",
+            "user": "peihu-nv",
+            "comments": 48,
+            "state": "open",
+            "category": "feature",
+            "labels": []
+          },
+          {
+            "number": 22675,
+            "title": "[None][feat] Wide-EP fault tolerance: membership record, authority process and rendezvous store",
+            "html_url": "https://github.com/NVIDIA/TensorRT-LLM/pull/22675",
+            "user": "arusli-nv",
+            "comments": 45,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "api-compatible"
+            ]
+          }
+        ]
+      },
+      "releases": []
+    },
+    "ggerganov/llama.cpp": {
+      "name": "ggerganov/llama.cpp",
+      "info": {
+        "stars": 137603,
+        "forks": 26670,
+        "open_issues": 2859,
+        "description": "LLM inference in C/C++"
+      },
+      "commits": {
+        "total": 13,
+        "by_category": {
+          "bug": 5,
+          "feature": 3,
+          "api": 2,
+          "model_support": 2,
+          "performance": 1
+        },
+        "top_authors": {
+          "Aleksander Grygier": 2,
+          "Ruben Ortlam": 2,
+          "Aman Gupta": 2,
+          "Max Krasnyansky": 1,
+          "Georgi Gerganov": 1,
+          "eltkey": 1,
+          "Radoslav Gerganov": 1,
+          "Sreesanth R": 1,
+          "lhez": 1,
+          "Todor Boinovski": 1
+        },
+        "key_commits": []
+      },
+      "issues": {
+        "total": 84,
+        "by_category": {
+          "bug": 60,
+          "feature": 10,
+          "other": 5,
+          "model_support": 5,
+          "kernel": 2,
+          "distributed": 1,
+          "api": 1
+        },
+        "notable": [
+          {
+            "number": 18405,
+            "title": "Feature Request: WebUI add reasoning effort level on a per-message basis",
+            "html_url": "https://github.com/ggml-org/llama.cpp/issues/18405",
+            "user": "engrtipusultan",
+            "comments": 18,
+            "state": "closed",
+            "category": "feature",
+            "labels": [
+              "enhancement",
+              "server/ui"
+            ]
+          },
+          {
+            "number": 32160,
+            "title": "Feature Request: ternary weights with a 1024-wide Hadamard rotation (one plane and multi-plane) - which way upstream?",
+            "html_url": "https://github.com/ggml-org/llama.cpp/issues/32160",
+            "user": "Anjielon",
+            "comments": 15,
+            "state": "open",
+            "category": "feature",
+            "labels": []
+          },
+          {
+            "number": 30884,
+            "title": "Flash attention (CUDA/HIP): garbage output at long context on gfx1201 (RDNA4) - immediate EOS, head_dim 256",
+            "html_url": "https://github.com/ggml-org/llama.cpp/issues/30884",
+            "user": "konopka",
+            "comments": 7,
+            "state": "open",
+            "category": "kernel",
+            "labels": []
+          },
+          {
+            "number": 30750,
+            "title": "json-schema-to-grammar: `enum`/`const` discard sibling constraints, so the grammar admits enum members the schema rejects",
+            "html_url": "https://github.com/ggml-org/llama.cpp/issues/30750",
+            "user": "amitabhsh",
+            "comments": 4,
+            "state": "closed",
+            "category": "other",
+            "labels": [
+              "stale"
+            ]
+          },
+          {
+            "number": 28249,
+            "title": "wiring up jinja input marking",
+            "html_url": "https://github.com/ggml-org/llama.cpp/issues/28249",
+            "user": "ngxson",
+            "comments": 4,
+            "state": "open",
+            "category": "other",
+            "labels": []
+          },
+          {
+            "number": 30018,
+            "title": "gemma4 : decode -5% since #29622 (bisected to 0bb496db, Vulkan / Arc B580)",
+            "html_url": "https://github.com/ggml-org/llama.cpp/issues/30018",
+            "user": "dosermen",
+            "comments": 4,
+            "state": "open",
+            "category": "model_support",
+            "labels": [
+              "stale"
+            ]
+          },
+          {
+            "number": 33631,
+            "title": "Feature Request: show input-layer weights (token_embd, per_layer_token_embd) apart in the memory breakdown",
+            "html_url": "https://github.com/ggml-org/llama.cpp/issues/33631",
+            "user": "sigmaSd",
+            "comments": 3,
+            "state": "open",
+            "category": "feature",
+            "labels": []
+          },
+          {
+            "number": 31425,
+            "title": "--load-mode none - seems to me like is being ignored",
+            "html_url": "https://github.com/ggml-org/llama.cpp/issues/31425",
+            "user": "evofromko",
+            "comments": 3,
+            "state": "open",
+            "category": "other",
+            "labels": [
+              "bug-unconfirmed",
+              "stale"
+            ]
+          }
+        ]
+      },
+      "pull_requests": {
+        "total": 162,
+        "merged": 27,
+        "open": 127,
+        "closed": 8,
+        "by_category": {
+          "feature": 39,
+          "bug": 29,
+          "other": 22,
+          "performance": 18,
+          "model_support": 18,
+          "kernel": 12,
+          "ci_docs": 10,
+          "api": 9,
+          "distributed": 4,
+          "refactor": 1
+        },
+        "notable": [
+          {
+            "number": 15091,
+            "title": "llama : add gpt-oss",
+            "html_url": "https://github.com/ggml-org/llama.cpp/pull/15091",
+            "user": "ggerganov",
+            "comments": 51,
+            "state": "merged",
+            "category": "feature",
+            "labels": [
+              "testing",
+              "Nvidia GPU",
+              "Vulkan",
+              "examples",
+              "python",
+              "server",
+              "ggml",
+              "SYCL",
+              "Apple Metal",
+              "Ascend NPU",
+              "OpenCL"
+            ]
+          },
+          {
+            "number": 30715,
+            "title": "Add `JQ2_K`, `JQ3_K`, `JQ4_K`, `JQ5_K` and `JQ6_K` quantization types (CPU)",
+            "html_url": "https://github.com/ggml-org/llama.cpp/pull/30715",
+            "user": "EAddario",
+            "comments": 41,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "testing",
+              "examples",
+              "ggml",
+              "SYCL",
+              "Apple Metal",
+              "conversion"
+            ]
+          },
+          {
+            "number": 31802,
+            "title": "ggml-cuda: fused q8_0/q4_0/f8_e4m3 KV dequant in the MMA flash-attention kernels",
+            "html_url": "https://github.com/ggml-org/llama.cpp/pull/31802",
+            "user": "diabluz",
+            "comments": 25,
+            "state": "open",
+            "category": "kernel",
+            "labels": [
+              "testing",
+              "ggml",
+              "CUDA"
+            ]
+          },
+          {
+            "number": 30815,
+            "title": "qwen4exp :  QSA with chunking",
+            "html_url": "https://github.com/ggml-org/llama.cpp/pull/30815",
+            "user": "sanmai",
+            "comments": 22,
+            "state": "open",
+            "category": "model_support",
+            "labels": [
+              "model",
+              "testing",
+              "Vulkan",
+              "ggml",
+              "CUDA"
+            ]
+          },
+          {
+            "number": 29143,
+            "title": "feat(qwen35): support d2t draft-vocabulary trim for MTP speculative decoding",
+            "html_url": "https://github.com/ggml-org/llama.cpp/pull/29143",
+            "user": "Shreesh-Sree",
+            "comments": 22,
+            "state": "merged",
+            "category": "feature",
+            "labels": [
+              "model",
+              "merge ready"
+            ]
+          },
+          {
+            "number": 31139,
+            "title": "Add max allocation size reporting and split MoE cache groups",
+            "html_url": "https://github.com/ggml-org/llama.cpp/pull/31139",
+            "user": "sasa7812",
+            "comments": 21,
+            "state": "open",
+            "category": "feature",
+            "labels": [
+              "Vulkan",
+              "ggml",
+              "SYCL",
+              "Apple Metal",
+              "Ascend NPU",
+              "OpenCL",
+              "IBM zDNN",
+              "Hexagon",
+              "CUDA",
+              "OpenVINO",
+              "WebGPU"
+            ]
+          },
+          {
+            "number": 32706,
+            "title": "vulkan: enable coopmat on Intel Alchemist dGPU",
+            "html_url": "https://github.com/ggml-org/llama.cpp/pull/32706",
+            "user": "bmrowe",
+            "comments": 21,
+            "state": "open",
+            "category": "other",
+            "labels": [
+              "Vulkan",
+              "ggml"
+            ]
+          },
+          {
+            "number": 33682,
+            "title": "CUDA: sparse flash attention decode for a q8_0 K/V cache",
+            "html_url": "https://github.com/ggml-org/llama.cpp/pull/33682",
+            "user": "milescoviello",
+            "comments": 21,
+            "state": "open",
+            "category": "kernel",
+            "labels": [
+              "model",
+              "ggml",
+              "CUDA"
+            ]
+          },
+          {
+            "number": 132,
+            "title": "🚀 Dockerize llamacpp",
+            "html_url": "https://github.com/ggml-org/llama.cpp/pull/132",
+            "user": "bernatvadell",
+            "comments": 20,
+            "state": "merged",
+            "category": "model_support",
+            "labels": []
+          },
+          {
+            "number": 33412,
+            "title": "vulkan: generated epilogue fusion",
+            "html_url": "https://github.com/ggml-org/llama.cpp/pull/33412",
+            "user": "jeffbolznv",
+            "comments": 20,
+            "state": "open",
+            "category": "ci_docs",
+            "labels": [
+              "documentation",
+              "build",
+              "testing",
+              "Vulkan",
+              "ggml"
+            ]
+          }
+        ]
+      },
+      "releases": [
+        {
+          "tag_name": "b13019",
+          "name": "b13019",
+          "html_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+          "published_at": "2026-12-05T18:27:09Z",
+          "body": "<details open>\n\nggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan (#33689)\n\nDeclare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input-only"
+        },
+        {
+          "tag_name": "b13018",
+          "name": "b13018",
+          "html_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+          "published_at": "2026-12-05T18:08:21Z",
+          "body": "<details open>\n\nggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K (#31736)\n\n* ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K\n\nAdd a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when\nggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked\nQ5_K dispatch al"
+        },
+        {
+          "tag_name": "b13017",
+          "name": "b13017",
+          "html_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+          "published_at": "2026-12-05T17:43:11Z",
+          "body": "<details open>\n\nvulkan: optimize vision encoder performance on AMD RDNA3/4 (#33800)\n\n* vulkan: extend FA flip shader to handle head widths divisible by eight and partial KV tiles\n\n* optimize fp16 matmul for vision decoder shapes\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <h"
+        },
+        {
+          "tag_name": "b13016",
+          "name": "b13016",
+          "html_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016",
+          "published_at": "2026-12-05T16:19:37Z",
+          "body": "<details open>\n\nggml-cpu : move f8_e4m3 dot product locals inside arch guard (#33810)\n\nFixes -Werror=unused-variable on non-AVX x86 targets introduced by #33714.\n\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Att"
+        },
+        {
+          "tag_name": "b13007",
+          "name": "b13007",
+          "html_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13007",
+          "published_at": "2026-12-05T12:37:16Z",
+          "body": "<details open>\n\nCUDA: few-row MMQ for F8_E4M3 weights (#33584)\n\n* CUDA: few-row MMQ for F8_E4M3\n\n* CUDA: few-row MMQ for F8_E4M3 on Ada and Ampere\n\n* CUDA: few-row gate checks dim-0 strides and F8 src1 precision\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com"
+        }
+      ]
+    }
+  },
+  "cross_summary": {
+    "repos": [
+      {
+        "name": "sgl-project/sglang",
+        "stars": 39442,
+        "commits": 44,
+        "issues": 23,
+        "prs": 500,
+        "prs_merged": 38,
+        "releases": 0
+      },
+      {
+        "name": "vllm-project/vllm",
+        "stars": 98271,
+        "commits": 38,
+        "issues": 34,
+        "prs": 500,
+        "prs_merged": 40,
+        "releases": 0
+      },
+      {
+        "name": "ggerganov/llama.cpp",
+        "stars": 137603,
+        "commits": 13,
+        "issues": 84,
+        "prs": 162,
+        "prs_merged": 27,
+        "releases": 5
+      },
+      {
+        "name": "NVIDIA/TensorRT-LLM",
+        "stars": 15204,
+        "commits": 9,
+        "issues": 7,
+        "prs": 135,
+        "prs_merged": 16,
+        "releases": 0
+      }
+    ],
+    "totals": {
+      "stars": 290520,
+      "commits": 104,
+      "issues": 148,
+      "prs": 1297,
+      "releases": 5
+    }
+  },
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T22:38:35.043581+00:00"
+}
